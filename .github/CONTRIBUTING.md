@@ -123,4 +123,4 @@ For more details about pull requests workflow, please read [GitHub's guides](htt
 
 ## License
 
-By contributing to `huo`, you agree that your contributions will be licensed under the [LICENSE](LICENSE) file in the root directory of this source tree.
+By contributing to `huo`, you agree that your contributions will be licensed under the [MIT License](../LICENSE).

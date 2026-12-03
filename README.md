@@ -175,4 +175,4 @@ lean/                         Formal results for residual backprojection
 
 ## License
 
-[GPL-3.0](LICENSE).
+Huo is licensed under the [MIT License](LICENSE).

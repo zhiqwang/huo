@@ -1,4 +1,5 @@
-# Copyright (c) 2022, Zhiqiang Wang. All rights reserved.
+# Copyright (c) 2022 Zhiqiang Wang
+# SPDX-License-Identifier: MIT
 
 from huo.geometry import FanbeamGeometry
 
