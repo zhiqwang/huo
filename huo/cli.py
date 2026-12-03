@@ -1,4 +1,5 @@
-# Copyright (c) 2022, Zhiqiang Wang. All rights reserved.
+# Copyright (c) 2022 Zhiqiang Wang
+# SPDX-License-Identifier: MIT
 
 """Reconstruct NumPy measurements by minimizing projection loss with Adam."""
 

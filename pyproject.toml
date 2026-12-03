@@ -7,7 +7,8 @@ name = "huo"
 version = "0.1.0a0"
 description = "Differentiable fan-beam CT projection and reconstruction with PyTorch and JAX"
 readme = "README.md"
-license = "GPL-3.0-only"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 authors = [
     { name = "Zhiqiang Wang", email = "zhiqwang@outlook.com" },
@@ -16,7 +17,6 @@ keywords = ["scientific-computing", "computed-tomography", "image-reconstruction
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",

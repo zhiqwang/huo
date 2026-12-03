@@ -30,6 +30,7 @@ const result = spawnSync(
   { stdio: "inherit" },
 );
 if (result.status !== 0) process.exit(result.status ?? 1);
+cpSync("../LICENSE", "dist/LICENSE");
 if (!docs) {
   mkdirSync("dist/demo/static", { recursive: true });
   cpSync("demo/index.html", "dist/demo/index.html");
